@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kalima — ten Egyptian Arabic words a day</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="index.html"><span class="mark">ك</span><span class="t">Kalima</span></a>
+    <nav class="nav" aria-label="Main">
+      <a class="on" href="index.html">Today</a>
+      <a href="drill.html">Practise</a>
+      <a href="progress.html">Progress</a>
+    </nav>
+    <div class="streak" title="Days in a row"><svg width="13" height="15" viewBox="0 0 24 28" aria-hidden="true" style="display:block"><path d="M12 1c1 5-4 6-4 11a4 4 0 0 0 8 0c0-1.6-.7-2.6-1.4-3.6C17.8 11 20 14.4 20 18a8 8 0 1 1-16 0C4 11 11 9 12 1Z" fill="#F2C14E"/></svg> <b id="streakNum">0</b> day streak</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hello">
+    <h1 id="helloName">Good morning, Saber.</h1>
+    <p id="helloSub">A few cards are due.</p>
+  </section>
+
+  <section class="dash">
+    <div class="panel">
+      <h2>Today's goal</h2>
+      <div class="next">
+        <div class="ring" id="ring" role="img" aria-label="Daily goal progress"></div>
+        <div class="next-copy">
+          <b id="nextName">Café and street</b>
+          <p id="nextNote">Eight cards ready now.</p>
+          <a class="btn btn-mint" id="startBtn" href="drill.html">Start a session</a>
+        </div>
+      </div>
+      <div class="week" id="week" aria-label="This week"></div>
+    </div>
+
+    <div class="panel">
+      <h2>How it works</h2>
+      <p style="color:var(--muted);font-size:14.5px">Each card comes back when you are about to forget it. Say <b style="color:var(--rose)">again</b> and it returns tomorrow; <b style="color:var(--sky)">good</b> pushes it a few days; <b style="color:var(--mint)">easy</b> pushes it a week.</p>
+      <div style="margin-top:16px;display:grid;gap:10px">
+        <div class="bar"><i style="width:62%"></i></div>
+        <p style="font-size:13px;color:var(--muted)">32 words across four decks, with transliteration and an example for each.</p>
+      </div>
+    </div>
+  </section>
+
+  <h2 style="font-size:15px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-top:26px">Your decks</h2>
+  <section class="decks" id="decks"></section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p class="foot-note">Kalima is a fictional study app, built as a portfolio demo. The vocabulary is real Egyptian Arabic; the progress it shows lives only in this browser.</p>
+    <p class="credit">Designed &amp; built by Eng Saber</p>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

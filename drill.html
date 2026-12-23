@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Practise — Kalima</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="index.html"><span class="mark">ك</span><span class="t">Kalima</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">Today</a>
+      <a class="on" href="drill.html">Practise</a>
+      <a href="progress.html">Progress</a>
+    </nav>
+    <div class="streak"><svg width="13" height="15" viewBox="0 0 24 28" aria-hidden="true" style="display:block"><path d="M12 1c1 5-4 6-4 11a4 4 0 0 0 8 0c0-1.6-.7-2.6-1.4-3.6C17.8 11 20 14.4 20 18a8 8 0 1 1-16 0C4 11 11 9 12 1Z" fill="#F2C14E"/></svg> <b id="streakNum">0</b> day streak</div>
+  </div>
+</header>
+
+<main class="session">
+  <div id="sessionView">
+    <div class="session-top">
+      <p id="deckName">Deck</p>
+      <p id="counter" class="mono">1 / 8</p>
+    </div>
+    <div class="progress"><i id="progressBar" style="width:0%"></i></div>
+
+    <div class="card-stage">
+      <div class="flash" id="flash" tabindex="0" role="button" aria-label="Show the answer">
+        <div class="arabic" id="arabic" lang="ar" dir="rtl">قهوة</div>
+        <div class="tr" id="tr">ahwa</div>
+        <div class="back" id="back">
+          <div class="en" id="en">coffee</div>
+          <div class="ex" id="ex"></div>
+        </div>
+        <div class="tap-hint" id="tapHint">Tap the card or press space to turn it</div>
+      </div>
+    </div>
+
+    <div class="rate" id="rate" hidden>
+      <button class="again" data-r="again">Again<small>tomorrow</small></button>
+      <button class="good" data-r="good">Good<small>in 4 days</small></button>
+      <button class="easy" data-r="easy">Easy<small>in 9 days</small></button>
+    </div>
+    <p class="kbd" id="kbdHint"><kbd>space</kbd> turn · <kbd>1</kbd> again · <kbd>2</kbd> good · <kbd>3</kbd> easy</p>
+  </div>
+
+  <div class="summary-card" id="summary">
+    <h1>Session done.</h1>
+    <p id="summaryLine">Eight cards, seven remembered.</p>
+    <div class="sum-stats">
+      <div><b id="sCount">8</b><span>cards</span></div>
+      <div><b id="sGood">7</b><span>good or easy</span></div>
+      <div><b id="sAgain">1</b><span>to revisit</span></div>
+    </div>
+    <p style="font-size:13.5px">The cards you rated again come back tomorrow morning. Nothing here is sent anywhere: the schedule lives in this browser.</p>
+    <div style="margin-top:20px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+      <a class="btn btn-mint" href="index.html">Back to today</a>
+      <a class="btn btn-ghost" href="progress.html">See progress</a>
+    </div>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p class="foot-note">Kalima is a fictional study app, built as a portfolio demo. The vocabulary is real Egyptian Arabic; the progress it shows lives only in this browser.</p>
+    <p class="credit">Designed &amp; built by Eng Saber</p>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="drill.js"></script>
+</body>
+</html>
